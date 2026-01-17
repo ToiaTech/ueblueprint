@@ -1,0 +1,243 @@
+{
+  "timestamp": "2026-01-17T15:14:21.423Z",
+  "pageTests": [
+    {
+      "name": "test-viewer",
+      "url": "/test-files/index.html",
+      "description": "Test Viewer Page with multiple node types",
+      "expectedNodes": [
+        "Event Node",
+        "Branch Node",
+        "Function Call",
+        "Variable Get",
+        "Comment Node"
+      ],
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/test-viewer.png",
+      "analysis": {
+        "nodeCount": 5,
+        "pinCount": 10,
+        "linkCount": 0,
+        "issues": [
+          {
+            "type": "error",
+            "message": "Blueprint element is not visible"
+          },
+          {
+            "type": "error",
+            "message": "Could not get blueprint bounding box: locator.boundingBox: Error: strict mode violation: locator('ueb-blueprint') resolved to 5 elements:\n    1) <ueb-blueprint class=\"\" data-zoom=\"0\" data-focused=\"false\" data-type=\"BLUEPRINT\" data-selecting=\"false\" data-scrolling=\"false\">…</ueb-blueprint> aka getByText('ⓘ Zoom 1:1 BLUEPRINT Event')\n    2) <ueb-blueprint class=\"\" data-zoom=\"0\" data-focused=\"false\" data-type=\"BLUEPRINT\" data-selecting=\"false\" data-scrolling=\"false\">…</ueb-blueprint> aka getByText('ⓘ Zoom 1:1 BLUEPRINT Branch')\n    3) <ueb-blueprint class=\"\" data-zoom=\"0\" data-focused=\"false\" data-type=\"BLUEPRINT\" data-selecting=\"false\" data-scrolling=\"false\">…</ueb-blueprint> aka getByText('ⓘ Zoom 1:1 BLUEPRINT Get')\n    4) <ueb-blueprint class=\"\" data-zoom=\"0\" data-focused=\"false\" data-type=\"BLUEPRINT\" data-selecting=\"false\" data-scrolling=\"false\">…</ueb-blueprint> aka getByText('ⓘ Zoom 1:1 BLUEPRINT My')\n    5) <ueb-blueprint class=\"\" data-zoom=\"0\" data-focused=\"false\" data-type=\"BLUEPRINT\" data-selecting=\"false\" data-scrolling=\"false\">…</ueb-blueprint> aka getByText('ⓘ Zoom 1:1 BLUEPRINT This is')\n\nCall log:\n  - waiting for locator('ueb-blueprint')\n"
+          }
+        ],
+        "consoleErrors": []
+      },
+      "status": "error"
+    },
+    {
+      "name": "main-blueprint",
+      "url": "/index.html",
+      "description": "Main index.html with WallSconce blueprint",
+      "expectedNodes": [
+        "FunctionEntry",
+        "VariableGet",
+        "CallFunction",
+        "Knot nodes"
+      ],
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/main-blueprint.png",
+      "analysis": {
+        "nodeCount": 17,
+        "pinCount": 37,
+        "linkCount": 19,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "status": "pass"
+    },
+    {
+      "name": "debug-page",
+      "url": "/debug.html",
+      "description": "Debug page (empty blueprint)",
+      "expectedNodes": [],
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/debug-page.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "status": "pass"
+    }
+  ],
+  "t3dTests": [
+    {
+      "file": "blueprint_event.t3d",
+      "name": "blueprint-event",
+      "description": "Event Node (BeginPlay)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/blueprint-event.png",
+      "analysis": {
+        "nodeCount": 1,
+        "pinCount": 2,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": true,
+      "status": "pass"
+    },
+    {
+      "file": "blueprint_function_call.t3d",
+      "name": "blueprint-function-call",
+      "description": "Function Call Node",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/blueprint-function-call.png",
+      "analysis": {
+        "nodeCount": 1,
+        "pinCount": 3,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": true,
+      "status": "pass"
+    },
+    {
+      "file": "blueprint_variable.t3d",
+      "name": "blueprint-variable",
+      "description": "Variable Get Node",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/blueprint-variable.png",
+      "analysis": {
+        "nodeCount": 1,
+        "pinCount": 1,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": true,
+      "status": "pass"
+    },
+    {
+      "file": "blueprint_comment.t3d",
+      "name": "blueprint-comment",
+      "description": "Comment Node",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/blueprint-comment.png",
+      "analysis": {
+        "nodeCount": 1,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": true,
+      "status": "pass"
+    },
+    {
+      "file": "complex_graph.t3d",
+      "name": "complex-graph",
+      "description": "Complex Graph with connections",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/complex-graph.png",
+      "analysis": {
+        "nodeCount": 2,
+        "pinCount": 5,
+        "linkCount": 1,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": true,
+      "status": "pass"
+    },
+    {
+      "file": "sound_cue_node.t3d",
+      "name": "sound-cue-node",
+      "description": "Sound Cue Node (may fail)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/sound-cue-node.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": false,
+      "status": "error"
+    },
+    {
+      "file": "pcg_node.t3d",
+      "name": "pcg-node",
+      "description": "PCG Editor Node (may fail)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/pcg-node.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": false,
+      "status": "error"
+    },
+    {
+      "file": "niagara_node.t3d",
+      "name": "niagara-node",
+      "description": "Niagara Node (may fail)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/niagara-node.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": false,
+      "status": "error"
+    },
+    {
+      "file": "material_expression.t3d",
+      "name": "material-expression",
+      "description": "Material Expression (may fail)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/material-expression.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": false,
+      "status": "error"
+    },
+    {
+      "file": "blueprint_knot.t3d",
+      "name": "blueprint-knot",
+      "description": "Knot Node (may fail)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/blueprint-knot.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": false,
+      "status": "error"
+    },
+    {
+      "file": "blueprint_macro.t3d",
+      "name": "blueprint-macro",
+      "description": "Macro Instance (may fail)",
+      "screenshot": "/home/user/ueblueprint/test-files/screenshots/blueprint-macro.png",
+      "analysis": {
+        "nodeCount": 0,
+        "pinCount": 0,
+        "linkCount": 0,
+        "issues": [],
+        "consoleErrors": []
+      },
+      "parseSuccess": false,
+      "status": "error"
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "passed": 7,
+    "warnings": 0,
+    "errors": 7
+  }
+}
