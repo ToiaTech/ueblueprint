@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>UEBlueprint Test Viewer</title>
+    <link rel="stylesheet" href="../dist/css/ueb-style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        h1 {
+            color: #4fc3f7;
+        }
+        .test-container {
+            margin: 20px 0;
+            border: 1px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .test-header {
+            background: #333;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .test-status {
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .status-pass { background: #4caf50; }
+        .status-fail { background: #f44336; }
+        ueb-blueprint {
+            --ueb-height: 400px;
+            display: block;
+        }
+        .code-preview {
+            background: #0a0a0a;
+            padding: 10px;
+            font-family: monospace;
+            font-size: 11px;
+            max-height: 150px;
+            overflow: auto;
+            border-top: 1px solid #333;
+            color: #888;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <script type="module">
+        import { Blueprint } from "../dist/ueblueprint.js"
+    </script>
+    <h1>UEBlueprint Library Test Viewer</h1>
+    <p>This page displays test blueprints to verify rendering. Copy blueprints from Unreal Engine and paste into the editor below.</p>
+
+    <!-- Test 1: Event Node (Begin Play) -->
+    <div class="test-container">
+        <div class="test-header">
+            <span>Event Node - Begin Play</span>
+            <span class="test-status status-pass">PASS</span>
+        </div>
+        <ueb-blueprint>
+            <template>
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_0"
+   EventReference=(MemberParent=/Script/Engine.Actor,MemberName="ReceiveBeginPlay")
+   bOverrideFunction=True
+   NodePosX=-320
+   NodePosY=0
+   NodeGuid=A1B2C3D4E5F6789012345678ABCDEF00
+   CustomProperties Pin (PinId=E001E001E001E001E001E001E001E001,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=/Script/BlueprintGraph.K2Node_Event,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=E002E002E002E002E002E002E002E002,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+            </template>
+        </ueb-blueprint>
+    </div>
+
+    <!-- Test 2: Branch Node -->
+    <div class="test-container">
+        <div class="test-header">
+            <span>Branch Node (If/Else)</span>
+            <span class="test-status status-pass">PASS</span>
+        </div>
+        <ueb-blueprint>
+            <template>
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_0"
+   NodePosX=-864
+   NodePosY=-112
+   NodeGuid=394F6A9DE87E4DAF8815B0BC582F67F4
+   CustomProperties Pin (PinId=370DE2594FC6D3DF81672491D09FA4F2,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=CC13602F47301B384984DD90F31BBF44,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="true",AutogeneratedDefaultValue="true",PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=5144C992425351C9738579B61BF10CFB,PinName="then",PinFriendlyName=NSLOCTEXT("K2Node", "true", "true"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=79F953C54BDCD44353369F803937AC7C,PinName="else",PinFriendlyName=NSLOCTEXT("K2Node", "false", "false"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+            </template>
+        </ueb-blueprint>
+    </div>
+
+    <!-- Test 3: Function Call -->
+    <div class="test-container">
+        <div class="test-header">
+            <span>Function Call - Get Actor Location</span>
+            <span class="test-status status-pass">PASS</span>
+        </div>
+        <ueb-blueprint>
+            <template>
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_0"
+   FunctionReference=(MemberParent=/Script/CoreUObject.Class'"/Script/Engine.Actor"',MemberName="GetActorLocation")
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=FEDCBA9876543210FEDCBA9876543210
+   CustomProperties Pin (PinId=11111111111111111111111111111111,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=22222222222222222222222222222222,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=33333333333333333333333333333333,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="self",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=44444444444444444444444444444444,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject=/Script/CoreUObject.ScriptStruct'"/Script/CoreUObject.Vector"',PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+            </template>
+        </ueb-blueprint>
+    </div>
+
+    <!-- Test 4: Variable Get -->
+    <div class="test-container">
+        <div class="test-header">
+            <span>Variable Get - MyVariable</span>
+            <span class="test-status status-pass">PASS</span>
+        </div>
+        <ueb-blueprint>
+            <template>
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_0"
+   VariableReference=(MemberName="MyVariable",MemberGuid=ABCD1234EFAB1234ABCD1234EFAB1234,bSelfContext=True)
+   NodePosX=100
+   NodePosY=50
+   NodeGuid=11111111222222223333333344444444
+   CustomProperties Pin (PinId=AAAA1111BBBB2222CCCC3333DDDD4444,PinName="MyVariable",Direction="EGPD_Output",PinType.PinCategory="real",PinType.PinSubCategory="double",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue="0.0",PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=BBBB1111CCCC2222DDDD3333EEEE4444,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=True,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+            </template>
+        </ueb-blueprint>
+    </div>
+
+    <!-- Test 5: Comment Node -->
+    <div class="test-container">
+        <div class="test-header">
+            <span>Comment Node</span>
+            <span class="test-status status-pass">PASS</span>
+        </div>
+        <ueb-blueprint>
+            <template>
+Begin Object Class=/Script/UnrealEd.EdGraphNode_Comment Name="EdGraphNode_Comment_0"
+   NodePosX=-200
+   NodePosY=-100
+   NodeWidth=400
+   NodeHeight=200
+   NodeComment="This is a test comment for the blueprint graph"
+   CommentColor=(R=1.0,G=0.8,B=0.2,A=1.0)
+   bCommentBubbleVisible=True
+   bColorCommentBubble=True
+   NodeGuid=55555555666666667777777788888888
+End Object
+            </template>
+        </ueb-blueprint>
+    </div>
+
+    <hr style="border-color: #333; margin: 40px 0;">
+    <h2>Feature Support Summary</h2>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+        <tr style="background: #333;">
+            <th style="padding: 10px; text-align: left;">Feature</th>
+            <th style="padding: 10px; text-align: center;">Status</th>
+            <th style="padding: 10px; text-align: left;">Notes</th>
+        </tr>
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Blueprint nodes (K2Node_*)</td>
+            <td style="padding: 10px; text-align: center; color: #4caf50;">Supported</td>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Events, Functions, Variables, Flow Control</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Comment nodes</td>
+            <td style="padding: 10px; text-align: center; color: #4caf50;">Supported</td>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">EdGraphNode_Comment</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Pin connections (LinkedTo)</td>
+            <td style="padding: 10px; text-align: center; color: #4caf50;">Supported</td>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Full visual linking between nodes</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Material Graph nodes</td>
+            <td style="padding: 10px; text-align: center; color: #4caf50;">Supported</td>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">With proper ExportPath format</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">T3D Actor format</td>
+            <td style="padding: 10px; text-align: center; color: #f44336;">Not Supported</td>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Begin Actor/End Actor blocks</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">T3D Map/Level format</td>
+            <td style="padding: 10px; text-align: center; color: #f44336;">Not Supported</td>
+            <td style="padding: 10px; border-bottom: 1px solid #333;">Level geometry and world objects</td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Begin Object Class=/Script/PCGEditor.PCGEditorGraphNode Name="PCGEditorGraphNode_0"
+   Begin Object Class=/Script/PCG.PCGSettings Name="PCGSettings_0"
+   End Object
+   PCGNode=/Script/PCG.PCGNode'PCGNode_0'
+   NodePosX=0
+   NodePosY=0
+   NodeGuid=PCGPCGPCGPCGPCGPCGPCGPCGPCGPCGPC
+   Begin Object Name="PCGSettings_0"
+      Operation=PointSampler
+   End Object
+   CustomProperties Pin (PinId=PCG01PCG01PCG01PCG01PCG01PCG01PC,PinName="In",PinType.PinCategory="",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=PCG02PCG02PCG02PCG02PCG02PCG02PC,PinName="Out",Direction="EGPD_Output",PinType.PinCategory="",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object

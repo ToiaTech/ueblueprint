@@ -1,0 +1,20 @@
+Begin Actor Class=/Script/Engine.PointLight Name="PointLight_0" Archetype=/Script/Engine.PointLight'/Script/Engine.Default__PointLight'
+   Begin Object Name="PointLightComponent0"
+   End Object
+   Begin Object Name="LightComponent0"
+   End Object
+   Begin Object Name="PointLightComponent0"
+      Intensity=5000.000000
+      LightColor=(R=255,G=200,B=150,A=255)
+      AttenuationRadius=1000.000000
+      SourceRadius=0.000000
+      SoftSourceRadius=0.000000
+      SourceLength=0.000000
+   End Object
+   Begin Object Name="LightComponent0"
+      Mobility=Movable
+   End Object
+   PointLightComponent=PointLightComponent'PointLightComponent0'
+   LightComponent=LightComponent'LightComponent0'
+   RootComponent=PointLightComponent'PointLightComponent0'
+End Actor

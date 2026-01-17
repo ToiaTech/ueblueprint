@@ -1,0 +1,13 @@
+Begin Actor Class=/Script/Engine.StaticMeshActor Name="StaticMeshActor_0" Archetype=/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'
+   Begin Object Name="StaticMeshComponent0"
+   End Object
+   Begin Object Name="StaticMeshComponent0"
+      StaticMesh=StaticMesh'/Game/Meshes/Cube.Cube'
+      RelativeLocation=(X=0.000000,Y=0.000000,Z=0.000000)
+      RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+      RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+   End Object
+   StaticMeshComponent=StaticMeshComponent'StaticMeshComponent0'
+   RootComponent=StaticMeshComponent'StaticMeshComponent0'
+   ActorLabel="MyStaticMesh"
+End Actor
