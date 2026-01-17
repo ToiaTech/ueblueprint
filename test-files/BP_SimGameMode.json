@@ -1,0 +1,38 @@
+{
+	"class":
+	{
+		"name": "BP_SimGameMode",
+		"parent": "GameModeBase",
+		"blueprintType": "Normal",
+		"description": "",
+		"category": "",
+		"assetPath": "/Game/SimBlank/Blueprints/BP_SimGameMode.BP_SimGameMode"
+	},
+	"variables": [],
+	"functions": [
+		{
+			"name": "UserConstructionScript",
+			"type": "Function",
+			"description": "",
+			"category": "",
+			"isCallInEditor": false,
+			"isPure": false,
+			"isConst": false,
+			"accessSpecifier": "Public",
+			"parameters": [],
+			"graphExport": "Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name=\"K2Node_FunctionEntry_0\" ExportPath=\"/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/SimBlank/Blueprints/BP_SimGameMode.BP_SimGameMode:UserConstructionScript.K2Node_FunctionEntry_0'\"\r\n   FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.Actor'\",MemberName=\"UserConstructionScript\")\r\n   NodeGuid=E7154A3948360D234CAFC28F0396C5C7\r\n   CustomProperties Pin (PinId=155BCA34495CCD4F3A37A3B48B824728,PinName=\"then\",Direction=\"EGPD_Output\",PinType.PinCategory=\"exec\",PinType.PinSubCategory=\"\",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)\r\nEnd Object\r\n"
+		},
+		{
+			"name": "Event BeginPlay",
+			"type": "Event",
+			"description": "Event when play begins for this actor.\n\nTarget is Actor",
+			"graphExport": "Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name=\"K2Node_Event_0\" ExportPath=\"/Script/BlueprintGraph.K2Node_Event'/Game/SimBlank/Blueprints/BP_SimGameMode.BP_SimGameMode:EventGraph.K2Node_Event_0'\"\r\n   EventReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.Actor'\",MemberName=\"ReceiveBeginPlay\")\r\n   bOverrideFunction=True\r\n   EnabledState=Disabled\r\n   bCommentBubblePinned=True\r\n   bCommentBubbleVisible=True\r\n   NodeComment=\"This node is disabled and will not be called.\\nDrag off pins to build functionality.\"\r\n   NodeGuid=A55898FD4A9A92EEFE69C89F1A92C7F0\r\n   CustomProperties Pin (PinId=6CE4904645093022D0C8E4B63E6B8978,PinName=\"OutputDelegate\",Direction=\"EGPD_Output\",PinType.PinCategory=\"delegate\",PinType.PinSubCategory=\"\",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.Actor'\",MemberName=\"ReceiveBeginPlay\"),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)\r\n   CustomProperties Pin (PinId=6A76E7484F1520D23CA0369F2DE7D6E6,PinName=\"then\",Direction=\"EGPD_Output\",PinType.PinCategory=\"exec\",PinType.PinSubCategory=\"\",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)\r\nEnd Object\r\n"
+		},
+		{
+			"name": "Event Tick",
+			"type": "Event",
+			"description": "Event called every frame, if ticking is enabled\n\nTarget is Actor",
+			"graphExport": "Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name=\"K2Node_Event_1\" ExportPath=\"/Script/BlueprintGraph.K2Node_Event'/Game/SimBlank/Blueprints/BP_SimGameMode.BP_SimGameMode:EventGraph.K2Node_Event_1'\"\r\n   EventReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.Actor'\",MemberName=\"ReceiveTick\")\r\n   bOverrideFunction=True\r\n   NodePosY=208\r\n   EnabledState=Disabled\r\n   bCommentBubblePinned=True\r\n   bCommentBubbleVisible=True\r\n   NodeComment=\"This node is disabled and will not be called.\\nDrag off pins to build functionality.\"\r\n   NodeGuid=6231A979490B914039F8CA8D8B2DC120\r\n   CustomProperties Pin (PinId=CFA61D1A40FB91077DF10CBB355EF47B,PinName=\"OutputDelegate\",Direction=\"EGPD_Output\",PinType.PinCategory=\"delegate\",PinType.PinSubCategory=\"\",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.Actor'\",MemberName=\"ReceiveTick\"),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)\r\n   CustomProperties Pin (PinId=2C75C86942496D7398726DB2B16EA846,PinName=\"then\",Direction=\"EGPD_Output\",PinType.PinCategory=\"exec\",PinType.PinSubCategory=\"\",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)\r\n   CustomProperties Pin (PinId=2DD2D3184271AC92A443FAB0BC438ACE,PinName=\"DeltaSeconds\",PinToolTip=\"Delta Seconds\\nFloat (single-precision)\",Direction=\"EGPD_Output\",PinType.PinCategory=\"real\",PinType.PinSubCategory=\"float\",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,DefaultValue=\"0.0\",AutogeneratedDefaultValue=\"0.0\",PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)\r\nEnd Object\r\n"
+		}
+	]
+}
