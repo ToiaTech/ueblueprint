@@ -22,9 +22,28 @@ export default function nodeIcon(entity) {
         case p.customEvent: return SVGIcon.event
         case p.doN: return SVGIcon.doN
         case p.doOnce: return SVGIcon.doOnce
-        case p.dynamicCast: return SVGIcon.cast
-        case p.enumLiteral: return SVGIcon.enum
-        case p.event: return SVGIcon.event
+        case p.dynamicCast:
+        case p.classDynamicCast:
+        case p.castByteToEnum:
+        case p.convertAsset:
+            return SVGIcon.cast
+        case p.enumLiteral:
+        case p.enumEquality:
+        case p.enumInequality:
+        case p.getEnumeratorName:
+        case p.getEnumeratorNameAsString:
+        case p.getNumEnumEntries:
+        case p.bitmaskLiteral:
+            return SVGIcon.enum
+        case p.event:
+        case p.inputAction:
+        case p.inputActionEvent:
+        case p.inputAxisEvent:
+        case p.inputKeyEvent:
+        case p.inputTouch:
+        case p.inputTouchEvent:
+        case p.generatedBoundEvent:
+            return SVGIcon.event
         case p.executionSequence:
         case p.multiGate:
             return SVGIcon.sequence
@@ -43,11 +62,35 @@ export default function nodeIcon(entity) {
         case p.makeArray: return SVGIcon.makeArray
         case p.makeMap: return SVGIcon.makeMap
         case p.makeSet: return SVGIcon.makeSet
-        case p.makeStruct: return SVGIcon.makeStruct
+        case p.makeStruct:
+        case p.setFieldsInStruct:
+        case p.structMemberSet:
+        case p.instancedStruct:
+            return SVGIcon.makeStruct
+        case p.breakStruct:
+        case p.structMemberGet:
+            return SVGIcon.breakStruct
+        case p.getArrayItem:
+            return SVGIcon.makeArray
+        case p.mapForEach:
+        case p.setForEach:
+            return SVGIcon.forEachLoop
         case p.metasoundEditorGraphExternalNode: return SVGIcon.metasoundFunction
         case p.select: return SVGIcon.select
-        case p.spawnActorFromClass: return SVGIcon.spawnActor
+        case p.spawnActorFromClass:
+        case p.spawnActor:
+        case p.constructObjectFromClass:
+        case p.genericCreateObject:
+            return SVGIcon.spawnActor
         case p.timeline: return SVGIcon.timer
+        case p.doOnceMultiInput: return SVGIcon.doOnce
+        case p.tunnel:
+        case p.tunnelBoundary:
+        case p.composite:
+            return SVGIcon.macro
+        case p.loadAsset: return SVGIcon.timer
+        case p.delegateSet:
+            return SVGIcon.node
     }
     if (entity.switchTarget()) {
         return SVGIcon.switch

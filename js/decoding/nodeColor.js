@@ -17,6 +17,11 @@ export default function nodeColor(entity) {
         case p.pcgEditorGraphNodeOutput:
             return Configuration.nodeColors.red
         case p.makeStruct:
+        case p.breakStruct:
+        case p.setFieldsInStruct:
+        case p.structMemberGet:
+        case p.structMemberSet:
+        case p.instancedStruct:
             return Configuration.nodeColors.darkBlue
         case p.materialExpressionMaterialFunctionCall:
             return Configuration.nodeColors.blue
@@ -36,12 +41,26 @@ export default function nodeColor(entity) {
         case p.niagaraNodeFunctionCall:
             return Configuration.nodeColors.darkerBlue
         case p.dynamicCast:
+        case p.classDynamicCast:
+        case p.castByteToEnum:
             return Configuration.nodeColors.turquoise
         case p.inputDebugKey:
         case p.inputKey:
+        case p.inputAction:
+        case p.inputActionEvent:
+        case p.inputAxisEvent:
+        case p.inputKeyEvent:
+        case p.inputTouch:
+        case p.inputTouchEvent:
             return Configuration.nodeColors.red
         case p.createDelegate:
         case p.enumLiteral:
+        case p.enumEquality:
+        case p.enumInequality:
+        case p.getEnumeratorName:
+        case p.getEnumeratorNameAsString:
+        case p.getNumEnumEntries:
+        case p.bitmaskLiteral:
         case p.makeArray:
         case p.makeMap:
         case p.materialGraphNode:
@@ -50,7 +69,13 @@ export default function nodeColor(entity) {
         case p.executionSequence:
         case p.ifThenElse:
         case p.macro:
+        case p.tunnel:
+        case p.tunnelBoundary:
+        case p.composite:
         case p.multiGate:
+        case p.mapForEach:
+        case p.setForEach:
+        case p.doOnceMultiInput:
             return Configuration.nodeColors.gray
         case p.functionEntry:
         case p.functionResult:
