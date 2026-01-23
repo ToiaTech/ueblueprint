@@ -59,10 +59,20 @@ export default class BlueprintTemplate extends ITemplate {
         super.initialize(element)
         this.element.style.cssText = Object.entries(BlueprintTemplate.styleVariables)
             .map(([k, v]) => `${k}:${v};`).join("")
-        const htmlTemplate =  /** @type {HTMLTemplateElement} */(
+        let htmlTemplate =  /** @type {HTMLTemplateElement} */(
             this.element.querySelector(":scope > template")
         )?.content.textContent
         if (htmlTemplate) {
+            // Check if content is base64-encoded (via data-base64 attribute)
+            if (this.element.dataset.base64 === "true") {
+                try {
+                    htmlTemplate = this.decodeBase64ToUtf8(htmlTemplate.trim())
+                    delete this.element.dataset.base64
+                } catch (error) {
+                    console.error("Failed to decode base64 template content:", error)
+                    return
+                }
+            }
             this.element.requestUpdate()
             this.element.updateComplete.then(() => {
                 this.blueprint.mousePosition = [
@@ -73,6 +83,20 @@ export default class BlueprintTemplate extends ITemplate {
                 this.blueprint.unselectAll()
             })
         }
+    }
+
+    /**
+     * Decode Base64 string to UTF-8 text
+     * @param {string} base64
+     * @returns {string}
+     */
+    decodeBase64ToUtf8(base64) {
+        const binaryString = atob(base64)
+        const bytes = new Uint8Array(binaryString.length)
+        for (let i = 0; i < binaryString.length; i++) {
+            bytes[i] = binaryString.charCodeAt(i)
+        }
+        return new TextDecoder("utf-8").decode(bytes)
     }
 
     setup() {
